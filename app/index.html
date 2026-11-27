@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Radar — Black Friday 2026 Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday &amp; Cyber Monday 2026</p>
+    <h1><a href="#/">Deal Radar</a></h1>
+    <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on each one.</p>
+    <p id="best" class="best"></p>
+  </div>
+</header>
+<div class="wrap">
+  <section class="controls" aria-label="Search and filter deals">
+    <label>Search <input id="search" type="search" placeholder="Search a product, store or category…" autocomplete="off"></label>
+    <label>Category
+      <select id="category"><option value="all">All categories</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option value="all">All stores</option></select>
+    </label>
+    <label>Min. discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort">
+        <option value="discount-desc">Biggest discount</option>
+        <option value="saving-desc">Biggest saving</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="new-low">New lows first</option>
+      </select>
+    </label>
+  </section>
+  <p id="count" class="count" aria-live="polite"></p>
+  <main id="app"></main>
+  <footer>
+    <p>Every price on this page was read on Friday 27 November 2026 from the deals source named on each deal. Discounts are computed from the two prices shown. Prices change fast on Black Friday — always confirm at checkout.</p>
+    <p>Deal Radar is an independent finder. It is not affiliated with Amazon, Walmart, Best Buy, Target, Newegg or Sephora.</p>
+  </footer>
+</div>
+</body>
+</html>
